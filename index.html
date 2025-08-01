@@ -1,0 +1,115 @@
+<html><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Girlfriend's Day Shanaya 💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffd1dc, #ffe4e1);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      color: #d6336c;
+      text-shadow: 1px 1px #fff;
+    }
+    p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      text-align: center;
+      color: #5c2c2c;
+      margin: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      background: #d6336c;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(45deg);
+      animation: float 3s linear infinite;
+    }
+    .heart::before, .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(45deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-200px) rotate(45deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Girlfriend’s Day Shanaya 💖</h1>
+  <p>
+    You’re the best thing that’s ever happened to me.<br>
+    From your cheeky smile to the way you light up my darkest days... <br>
+    I just want to say—thank you for being mine.<br>
+    Today’s all about *you*, beautiful.
+  </p>
+  <button onclick="releaseHearts()">Click for a surprise 💘</button>
+
+  <script>
+    function releaseHearts() {
+      for (let i = 0; i < 30; i++) {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.top = "100vh";
+        heart.style.animationDuration = (Math.random() * 2 + 2) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 3000);
+      }
+
+      const msg = [
+        "I love you more than words, Shanaya 💖",
+        "You're my forever, baby 🌹",
+        "To the moon and back 🌙",
+        "Your smile is my peace ☀️",
+        "Every day with you is a gift 🎁"
+      ];
+      alert(msg[Math.floor(Math.random() * msg.length)]);
+    }
+  </script>
+
+
+</body></html>
